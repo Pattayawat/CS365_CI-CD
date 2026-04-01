@@ -9,9 +9,9 @@ jobs:
       - uses: actions/checkout@v5
 
       - name: Install dependencies
-        working-directory: ./sample-app
+        working-directory: sample-app
         run: npm 
       
       - name: Run tests
-        working-directory: ./sample-app
+        working-directory: sample-app
         run: npm test

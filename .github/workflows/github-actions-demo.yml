@@ -1,0 +1,17 @@
+name: Sample Application Workflow
+
+on: [push]
+jobs:
+  sample_app_tests:
+    nme: Run Tests Using Jest
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Install dependencies
+        working-directory: ./sample-app
+        run: npm 
+      
+      - name: Run tests
+        working-directory: ./sample-app
+        run: npm test
